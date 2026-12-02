@@ -48,10 +48,12 @@ fields_of_interests:
   [
     "Web Development",
     "UI/UX",
-    "CSS",
+    "CSS and React.js",
+    "C and C++",
+    "OOP in Java",
   ]
   
-currently_learning: ["React.js", "DSA in C"]
+currently_learning: ["Next.js", "DSA in C"]
 hobbies: ["Dance", "Drama", "Anchoring", "Swimming"]
 ```
   
